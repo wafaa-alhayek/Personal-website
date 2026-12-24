@@ -1,11 +1,11 @@
 {
   "name": "Wafa Alhayek",
-  "roles": "Artist / Writer / Data practitioner",
+  "roles": "Artist / Builder / Data practitioner",
   "accent": "#D6177A",
   "hero": {
-    "eyebrow": "Featured work",
+    "eyebrow": "Collage · Tools · Data · Research",
     "headline": "A collection of fragments, ideas and observations.",
-    "intro": "I make collages, write, and work with data. These are different ways of looking closely, at images, language and patterns, and of finding connections.",
+    "intro": "I make collages, build software for the communities I work with, and turn hard-to-reach data into something people can use. Different ways of looking closely, at images, systems and patterns.",
     "note": "images / ideas / observations",
     "sideDecoration": "/img/deco/scrap-newsprint.webp"
   },
@@ -18,6 +18,28 @@
     "detail": "Opening reception October 30",
     "link": ""
   },
+  "strands": {
+    "art": {
+      "label": "Art",
+      "line": "Digital collage and drawing, untitled, in sequence."
+    },
+    "tools": {
+      "label": "Tools",
+      "line": "Software for daily life where the infrastructure is thin."
+    },
+    "data": {
+      "label": "Data",
+      "line": "Pipelines and analysis for humanitarian and research teams."
+    },
+    "research": {
+      "label": "Research",
+      "line": "Papers, benchmarks and notes on how models reason."
+    }
+  },
+  "work": {
+    "headline": "Tools, data and research.",
+    "intro": "Each project starts from a question about a real place or a real constraint, and ends with something reproducible. Most of it is open on GitHub."
+  },
   "archive": {
     "headline": "Untitled works, in sequence.",
     "intro": "Collages and drawings, numbered by the capture reference the phone gave each file. The works are untitled. The number is an address, not an interpretation.",
@@ -27,10 +49,6 @@
   "writing": {
     "headline": "Notes, fragments, essays.",
     "decoration": "/img/deco/scrap-pink.webp"
-  },
-  "data": {
-    "headline": "Patterns, systems & inquiry.",
-    "intro": "Each project starts from a question and ends with something reproducible."
   },
   "about": {
     "headline": "The person behind the work.",
@@ -53,6 +71,6 @@
     "email": "",
     "instagram": "",
     "linkedin": "",
-    "github": ""
+    "github": "https://github.com/wafaa-alhayek"
   }
 }

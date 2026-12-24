@@ -77,11 +77,11 @@ content:
           - { name: published, label: Show on the site, type: boolean, default: true }
           - { name: sample, label: Mark as sample, type: boolean, default: false }
 
-  # ------------------------------------------------------------------- data
-  - name: data
-    label: Data projects
+  # --------------------------------------------------------------- projects
+  - name: projects
+    label: Projects (tools, data, research)
     type: file
-    path: content/data.json
+    path: content/projects.json
     format: json
     fields:
       - name: projects
@@ -90,15 +90,26 @@ content:
         list: true
         fields:
           - { name: title, label: Title, type: string, required: true }
-          - { name: summary, label: Summary, type: text }
-          - { name: status, label: Status, type: string, description: "e.g. Ongoing, Published" }
-          - { name: image, label: Thumbnail, type: image, description: "Optional. Without one, a small sketch chart is drawn." }
-          - name: chart
-            label: Sketch chart (when no thumbnail)
+          - { name: titleAr, label: Arabic name, type: string, description: Optional. Shown beside the title. }
+          - name: strand
+            label: Strand
+            type: select
+            default: tools
+            options: { values: [tools, data, research] }
+          - { name: year, label: Year, type: string }
+          - { name: summary, label: Summary, type: text, description: One or two sentences. Shown in the index. }
+          - { name: detail, label: More detail, type: text, description: "Shown when the row is opened. Leave an empty line between paragraphs." }
+          - { name: stack, label: Built with, type: string }
+          - { name: status, label: Status, type: string, description: "e.g. Prototype, Ongoing, Paper" }
+          - { name: repo, label: Code link, type: string }
+          - { name: live, label: Live link, type: string, description: Demo, paper or write-up. }
+          - { name: image, label: Thumbnail, type: image, description: "Optional. Without one, a two-colour plate is drawn." }
+          - name: plate
+            label: Plate pattern (when no thumbnail)
             type: select
             default: bars
-            options: { values: [bars, scatter, steps] }
-          - { name: link, label: Link, type: string, description: Repo, notebook or write-up. }
+            options: { values: [queue, pages, grid, ledger, steps, bars, scatter, flow] }
+          - { name: featured, label: Feature at the top, type: boolean, default: false, description: Up to three. }
           - { name: published, label: Show on the site, type: boolean, default: true }
           - { name: sample, label: Mark as sample, type: boolean, default: false }
 
@@ -167,8 +178,36 @@ content:
         fields:
           - { name: headline, label: Headline, type: string }
           - { name: decoration, label: Edge decoration, type: image }
-      - name: data
-        label: Data section
+      - name: strands
+        label: Front page strands
+        type: object
+        fields:
+          - name: art
+            label: Art
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: line, label: One line, type: string }
+          - name: tools
+            label: Tools
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: line, label: One line, type: string }
+          - name: data
+            label: Data
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: line, label: One line, type: string }
+          - name: research
+            label: Research
+            type: object
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: line, label: One line, type: string }
+      - name: work
+        label: Projects section
         type: object
         fields:
           - { name: headline, label: Headline, type: string }
