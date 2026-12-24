@@ -11,7 +11,7 @@ repo.
 
 ```
 index.html               the whole site: markup, CSS, rendering JS
-content/*.json           all content (works, writing, data, decorations, site)
+content/*.json           all content (works, writing, projects, decorations, site)
 .pages.yml               Pages CMS schema for those JSON files
 img/uploads/             masters uploaded through the CMS
 img/works/               generated: <ref>-1600.webp and <ref>-640.webp
@@ -46,9 +46,17 @@ reason not to.
 Type: **Bodoni Moda** display, **IBM Plex Mono** body, **Caveat** for the
 handwritten notes. Small text is uppercase with wide letter-spacing.
 
-Layout follows the first inspiration mockup: dark hero (featured work, mini
-gallery, exhibition note), paper archive, then two checkerboard rows
-(game | writing, data | about).
+Layout: dark hero (featured work, mini gallery, exhibition note), a strip of
+four strands (Art, Tools, Data, Research) with counts, the projects section
+(three featured cards with generated plates, then a filterable index), the
+paper archive, a checkerboard row (game | writing), then About.
+
+### Projects
+
+`content/projects.json`, one entry per tool / data / research project, with a
+`strand`. Without a thumbnail, `platePattern()` draws a grey sketch of what the
+project does and `ditherInto()` screens it to two colours, the same voice as
+the card backs. Only public repositories are listed.
 
 ### Archive puzzle
 
