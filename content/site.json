@@ -1,58 +1,34 @@
 {
   "name": "Wafa Alhayek",
-  "roles": "Artist / Writer / Data practitioner",
+  "tagline": "[ Portfolio, 2023–2026 ]",
   "accent": "#D6177A",
   "hero": {
-    "eyebrow": "Featured work",
-    "headline": "A collection of fragments, ideas and observations.",
-    "intro": "I make collages, write, and work with data. These are different ways of looking closely, at images, language and patterns, and of finding connections.",
-    "note": "images / ideas / observations",
-    "sideDecoration": "/img/deco/scrap-newsprint.webp"
+    "headline": "Data, tools and research for *the people doing the work.*",
+    "line1": "Data analysis and reporting for NGOs and agencies",
+    "line2": "Arabic-first tools, built for slow connections"
   },
-  "exhibition": {
-    "show": true,
-    "label": "Upcoming exhibition",
-    "title": "Pulp Stiction: Collage as an Act of Resistance",
-    "dates": "Oct 26 – Dec 11, 2026",
-    "venue": "Hopkins Hall Gallery, Columbus, Ohio",
-    "detail": "Opening reception October 30",
-    "link": ""
+  "contents": {
+    "data": "Reports, surveys, dashboards",
+    "tools": "Dor, Masroufi, Tadreeb",
+    "research": "ARC-AGI-2, TrafficFlowBench"
   },
-  "archive": {
-    "headline": "Untitled works, in sequence.",
-    "intro": "Collages and drawings, numbered by the capture reference the phone gave each file. The works are untitled. The number is an address, not an interpretation.",
-    "rowsPerPage": 2,
-    "balanceNote": "images / ideas / observations"
+  "work": {
+    "headline": "Small software for *slow connections* and real constraints."
   },
-  "writing": {
-    "headline": "Notes, fragments, essays.",
-    "decoration": "/img/deco/scrap-pink.webp"
+  "drawing": {
+    "headline": "Drawings, *by hand.*"
   },
-  "data": {
-    "headline": "Patterns, systems & inquiry.",
-    "intro": "Each project starts from a question and ends with something reproducible."
+  "collage": {
+    "headline": "And some *collage,* just for fun."
   },
   "about": {
-    "headline": "The person behind the work.",
-    "body": "I'm Wafa Alhayek, an artist, writer and data practitioner working in Nablus. My practice moves between analogue and digital, intuition and analysis, image and text.\n\nThe images are untitled and will stay that way. Titles ask a work to explain itself, and these don't. What the index gives instead is an address: the capture number assigned when the file was made, kept in sequence.\n\nMuch of the source material comes from the British Library's Flickr Commons release: over a million public-domain images from digitised 17th, 18th and 19th century books.",
-    "decoration": "/img/deco/scrap-paper.webp"
-  },
-  "game": {
-    "show": true,
-    "headline": "Draw a plate.",
-    "intro": "Three works, face down. Choose one.",
-    "lines": [
-      "Some things become smaller when named too quickly.",
-      "An image can hold a contradiction without resolving it.",
-      "The number is an address, not an interpretation.",
-      "Every fragment was once part of something whole.",
-      "Look again. It was there the first time."
-    ]
+    "body": "I’m Wafa Alhayek. I do data analysis and build small, Arabic-first tools for the people I work with. On the side, I draw and make collage.",
+    "cta": "Say *hello*"
   },
   "contact": {
     "email": "",
     "instagram": "",
     "linkedin": "",
-    "github": ""
+    "github": "https://github.com/wafaa-alhayek"
   }
 }
