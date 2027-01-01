@@ -13,7 +13,8 @@
       "live": "",
       "plate": "queue",
       "featured": true,
-      "published": true
+      "published": true,
+      "line": "A fair queue for bread lines and water points, on any phone or on paper."
     },
     {
       "title": "Humanitarian Reports Tracker",
@@ -27,7 +28,8 @@
       "live": "",
       "plate": "pages",
       "featured": true,
-      "published": true
+      "published": true,
+      "line": "Every number in a UN report, kept with the sentence it came from."
     },
     {
       "title": "From think-aloud to solver rules on ARC-AGI-2",
@@ -41,7 +43,9 @@
       "live": "",
       "plate": "grid",
       "featured": true,
-      "published": true
+      "published": true,
+      "short_title": "Think-aloud solver",
+      "line": "Puzzle rules taken from people explaining their thinking out loud."
     },
     {
       "title": "Masroufi",
@@ -56,7 +60,8 @@
       "live": "",
       "plate": "ledger",
       "featured": false,
-      "published": true
+      "published": true,
+      "line": "A household budget built from a bank statement export."
     },
     {
       "title": "Tadreeb",
@@ -71,7 +76,8 @@
       "live": "https://wafaa-alhayek.github.io/tadreeb/",
       "plate": "steps",
       "featured": false,
-      "published": true
+      "published": true,
+      "line": "Field training, from posting to a certificate anyone can verify."
     },
     {
       "title": "Local AI Analyst",
@@ -85,7 +91,8 @@
       "live": "",
       "plate": "bars",
       "featured": false,
-      "published": true
+      "published": true,
+      "line": "Ask your data questions in Arabic or English, offline."
     },
     {
       "title": "Survey Analyzer on Snowflake Cortex",
@@ -99,7 +106,9 @@
       "live": "",
       "plate": "scatter",
       "featured": false,
-      "published": true
+      "published": true,
+      "short_title": "Survey Analyzer",
+      "line": "Open-text survey answers in Arabic or English, sorted into themes."
     },
     {
       "title": "NGO Data Diagnostic",
@@ -113,7 +122,8 @@
       "live": "",
       "plate": "pages",
       "featured": false,
-      "published": true
+      "published": true,
+      "line": "Data-quality checks for KoboToolbox, Google Forms or Excel data."
     },
     {
       "title": "TrafficFlowBench",
@@ -127,7 +137,8 @@
       "live": "",
       "plate": "flow",
       "featured": false,
-      "published": true
+      "published": true,
+      "line": "A benchmark pipeline for the 2026 IEEE Big Data Cup."
     }
   ]
 }

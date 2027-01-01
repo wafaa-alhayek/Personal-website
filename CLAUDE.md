@@ -10,7 +10,7 @@ repo.
 ## Files
 
 ```
-index.html               the whole site: markup, CSS, rendering JS
+index.html               the whole site: markup, CSS, rendering JS (no deps)
 content/*.json           all content (works, writing, projects, decorations, site)
 .pages.yml               Pages CMS schema for those JSON files
 img/uploads/             masters uploaded through the CMS
@@ -37,50 +37,29 @@ reason not to.
 
 ## Design system
 
+Editorial, one column of numbered sections, approved 2027-01-01 (built first
+as the Framer Home page, then rebuilt here; the site stays on Cloudflare).
+
 | token      | value     | role                                    |
 |------------|-----------|-----------------------------------------|
-| `--ground` | `#15121C` | page background, near-black             |
-| `--paper`  | `#E6E2D6` | inverted content panels                 |
+| `--ground` | `#121014` | page background, near-black             |
+| `--paper`  | `#EDEAE2` | text, and the About panel               |
 | `--accent` | `#D6177A` | the only chromatic colour; overridable from site settings |
 
-Type: **Bodoni Moda** display, **IBM Plex Mono** body, **Caveat** for the
-handwritten notes. Small text is uppercase with wide letter-spacing.
+Type: **Archivo** (light 300 display, 400 body) with **Bodoni Moda italic**
+for accent words. In any CMS headline, `*stars*` mark the italic words.
+**No monospace font anywhere** (Wafa asked for the "terminal" font to go).
 
-Layout: dark hero (featured work, mini gallery, exhibition note), a strip of
-four strands (Art, Tools, Data, Research) with counts, the projects section
-(three featured cards with generated plates, then a filterable index), the
-paper archive, a checkerboard row (game | writing), then About.
+Order: hero, table of contents, [01–03] data/tools/research projects,
+[04] drawings, [05] collage ("just for fun", last on purpose), [06] about and
+contact. Professional work comes first; collage is the fun addition.
 
-### Projects
+Works: `content/works.json`, `set` is `drawing` or `collage`. With no
+drawings yet, the Drawing section shows placeholders. Both open in a viewer.
 
-`content/projects.json`, one entry per tool / data / research project, with a
-`strand`. Without a thumbnail, `platePattern()` draws a grey sketch of what the
-project does and `ditherInto()` screens it to two colours, the same voice as
-the card backs. Only public repositories are listed.
-
-### Archive puzzle
-
-Works keep their true proportions and are never cropped. `buildRows()` packs
-them into justified rows (each row scaled to fill the width exactly). When the
-next work would squash a row below ~74% of the target height, or the final row
-is short, a **balance tile** (pink dot, count, handwritten note, scrap from
-the decoration library) is slotted in instead. Rows are grouped into pages
-(`archive.rowsPerPage`), navigated by the rail on the right / arrows on phone.
-Widths and heights come from works.json so layout never waits on images.
-
-### Decorations
-
-Per work, set in the CMS and drawn by `decorate()`: tape label, torn edge
-(clip-path), scribble (SVG), texture (grain / halftone overlay). Section
-decorations (writing edge, about, exhibition note) are images from
-`content/decorations.json`.
-
-### Draw a plate (the game)
-
-Three face-down cards. Each back is the work screened to two colours with the
-same 8x8 Bayer matrix as `dither.py`, rendered at 2x and smoothed down (the
-original "screen" idea: keep `imageSmoothingEnabled` on). Picking one flips it
-to full colour with a line from `site.game.lines`.
+Motion (Wafa likes smooth motion): hero words rise in one by one, sections
+and cards reveal on scroll, collage drifts at different parallax speeds, the
+top bar hides while scrolling down. All off under `prefers-reduced-motion`.
 
 ---
 
@@ -91,13 +70,11 @@ number iOS assigned (`IMG_1055`) and ordered by it. This is a stated position,
 not an oversight. Precedents: Gonzalez-Torres, On Kawara. The About section
 says so explicitly.
 
-**Index shows two-colour plates; full colour only on open.** The collages are
-polychrome and the colour is load-bearing, so duotoning all of them would
-destroy the work. Duotone is the site's voice; colour is the reveal.
+**Collage shows in full colour.** The earlier two-colour plates and the game
+were dropped with the 2027 redesign.
 
-**Static, not Framer.** Framer was considered and rejected — the canvas
-generators would have become code components, meaning code maintenance inside
-someone else's editor, plus a paid plan for the custom domain.
+**Hosted here on Cloudflare, not Framer.** The design was made in Framer
+(project ytDErHFp7RxcO6eEWMeQ) but Wafa chose to keep Cloudflare + Pages CMS.
 
 **Source material is public domain.** Mostly the British Library's Flickr
 Commons release (the Mechanical Curator collection, 1M+ images from digitised
